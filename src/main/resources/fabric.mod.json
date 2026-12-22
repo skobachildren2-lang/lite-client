@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "liteclient",
+  "version": "${version}",
+  "name": "Lite Client",
+  "description": "Minimal visual HUD mod for Minecraft 1.21.11 with Right Shift menu, Cube Particles, Kill Effect, Friend List, local Waypoints (V), .cfg chat commands, Block Outline, Fullbright, Time Changer, and FPS Optimization.",
+  "authors": ["Lite Client"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.liteclient.LiteClientMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
